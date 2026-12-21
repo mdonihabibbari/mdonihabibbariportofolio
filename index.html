@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M. Doni Habib'Bari — Admin Produksi &amp; Vibe Coder</title>
+  <meta name="description"
+    content="Portofolio visual M. Doni Habib'Bari: Staf Administrasi Produksi & Vibe Coder. Membangun 17 menu Web Admin dan 6 bagian FORM APP untuk 3.326 jenis barang.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+
+<body>
+  <!-- Garis Progres Baca di Paling Atas -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <div class="page-shell">
+
+    <!-- Navbar Minimalis Bersih (Gaya /DH + 5 Menu Singkat) -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#beranda" class="brand-mark" aria-label="Kembali ke beranda">
+          <span class="brand-slash" aria-hidden="true">/</span><span class="brand-initials">MDH</span>
+          <span class="brand-label">M. DONI HABIB'BARI</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navigasi utama">
+          <a href="#beranda" class="nav-item is-active" data-nav-section="beranda">Beranda</a>
+          <a href="#tentang" class="nav-item" data-nav-section="tentang">Tentang</a>
+          <a href="#karya" class="nav-item" data-nav-section="karya">Karya</a>
+          <a href="#pengalaman" class="nav-item" data-nav-section="pengalaman">Pengalaman</a>
+        </nav>
+
+        <button type="button" class="hamburger-btn" id="mobile-menu-toggle" aria-expanded="false"
+          aria-controls="mobile-overlay" aria-label="Buka menu navigasi">
+          <span class="ham-line ham-1"></span>
+          <span class="ham-line ham-2"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-overlay" id="mobile-overlay" hidden>
+      <nav class="mobile-overlay-nav" aria-label="Navigasi mobile">
+        <a href="#beranda" class="mobile-link">Beranda</a>
+        <a href="#tentang" class="mobile-link">Tentang Saya</a>
+        <a href="#karya" class="mobile-link">Karya &amp; Tampilan</a>
+        <a href="#pengalaman" class="mobile-link">Pengalaman</a>
+      </nav>
+    </div>
+
+    <main>
+
+      <!-- 1. HERO EDITORIAL 3-KOLOM (TEMA TERANG, GAYA REFERENSI) -->
+      <section class="hero-editorial" id="beranda">
+        <div class="hero-backdrop-arc" aria-hidden="true"></div>
+        <div class="container hero-three-col">
+
+          <!-- Kolom Kiri: Nama, Peran Vibe Coder & Tombol Scroll -->
+          <div class="hero-col-left">
+            <span class="hero-accent-bar hero-enter" style="--delay: 40ms" aria-hidden="true"></span>
+            <p class="hero-greeting hero-enter" style="--delay: 90ms">HALO, NAMA SAYA</p>
+            <h1 class="hero-name hero-enter" style="--delay: 140ms">M. Doni Habib'Bari,<br><span
+                class="hero-role-highlight">Admin Produksi &amp; Vibe Coder</span></h1>
+            <p class="hero-lead hero-enter" style="--delay: 200ms">Merancang aplikasi web operasional untuk
+              menyelesaikan kendala pencatatan gudang dengan dukungan AI dan otomasi alur kerja.</p>
+          </div>
+
+          <!-- Kolom Tengah: Potret Bersih Tema Terang -->
+          <div class="hero-col-center hero-enter-scale" style="--delay: 160ms">
+            <div class="portrait-orbit">
+              <div class="portrait-ring-outer" aria-hidden="true"></div>
+              <div class="portrait-frame">
+                <img src="assets/profile-photo.jpg" alt="Foto potret M. Doni Habib'Bari" class="portrait-img">
+              </div>
+              <div class="portrait-float-badge badge-bottom">
+                <span>Jakarta Barat · S1 Manajemen UBSI</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: 3 Blok Ringkas (Tentang, Karya, Hubungi) -->
+          <aside class="hero-col-right hero-enter" style="--delay: 220ms" aria-label="Ringkasan profil">
+            <div class="aside-block">
+              <h2 class="aside-title">Tentang Saya</h2>
+              <p class="aside-desc">Staf Administrasi Produksi &amp; Vibe Coder yang mengoptimalkan operasional gudang
+                melalui aplikasi web terintegrasi.</p>
+              <a href="#tentang" class="underline-link">
+                <span>Selengkapnya</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="aside-block">
+              <h2 class="aside-title">Karya Saya</h2>
+              <p class="aside-desc">Membangun Sistem Manajemen Stok (Inventory Management System) terintegrasi—terdiri
+                dari Web Admin dan FORM APP—yang mengelola 3.326 jenis barang.</p>
+              <a href="#karya" class="underline-link">
+                <span>Lihat portofolio</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="aside-block aside-block-last">
+              <h2 class="aside-title">Hubungi Saya</h2>
+              <div class="social-icon-row">
+                <a href="mailto:mdonihabibbari@gmail.com" class="icon-circle" title="Email: mdonihabibbari@gmail.com"
+                  aria-label="Kirim email">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </a>
+                <a href="https://wa.me/6287846946932" target="_blank" rel="noopener noreferrer" class="icon-circle"
+                  title="WhatsApp: +62 878-4694-6932" aria-label="Hubungi lewat WhatsApp">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </a>
+                <button type="button" class="icon-circle" id="btn-print-cv" title="Simpan sebagai PDF"
+                  aria-label="Cetak atau simpan PDF">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 6 2 18 2 18 9" />
+                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                    <rect x="6" y="14" width="12" height="8" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </section>
+
+      <!-- 2. / TENTANG SAYA — KENAPA DIBUAT & BUKTI GRAFIK NYATA (RINGKAS & VISUAL) -->
+      <section class="section-band" id="tentang">
+        <div class="container about-split">
+
+          <!-- Kiri: Inti Cerita Super Ringkas -->
+          <div class="about-left reveal-item">
+            <p class="section-kicker"><span class="brand-slash">/</span> TENTANG SAYA — MENGAPA SISTEM INI DIBANGUN</p>
+            <h2 class="section-title">Berawal dari Masalah Nyata di Gudang, Berakhir Menjadi Sistem Digital Terpadu.</h2>
+            <p class="body-copy">Sistem ini saya bangun karena operasional gudang sebelumnya masih bergantung pada kertas, chat, dan file Excel yang terpisah-pisah. Akibatnya, posisi stok per lantai sulit dilacak, rawan salah catat dan duplikasi, serta selisih stok baru ketahuan saat opname akhir bulan. Berbekal pemahaman alur lapangan, saya merancang dan mengeksekusi solusi ini secara cepat dengan pendekatan AI-assisted engineering (Google Antigravity) dan otomasi n8n — tetap mengedepankan validasi data, keamanan akses, dan kebutuhan nyata tim di lapangan.</p>
+            <blockquote class="about-subquote">"Tujuan utamanya sederhana: memastikan setiap barang yang keluar-masuk tercatat real-time, punya bukti jelas, dan bisa diaudit kapan saja tanpa membongkar tumpukan kertas."</blockquote>
+
+            <ul class="compact-points">
+              <li>
+                <span class="point-tag point-warn">Tantangan</span>
+                <span>Pencatatan manual berbasis kertas dan Excel terpisah membuat pelacakan stok antar-lantai sulit, rawan salah input, dan menyebabkan selisih stok opname WH 07 mencapai <strong>29,57%</strong>.</span>
+              </li>
+              <li>
+                <span class="point-tag point-blue">Solusi</span>
+                <span>Membangun FORM APP (6 modul kerja lapangan dengan bukti foto &amp; penguncian posisi lantai) yang terhubung real-time ke Web Admin (17 menu operasional, verifikasi draf selisih, dan audit trail).</span>
+              </li>
+              <li>
+                <span class="point-tag point-ok">Hasil</span>
+                <span>Selisih stok opname berhasil ditekan turun menjadi <strong>1,22%</strong>, dengan <strong>629/629 item non-selisih (100%)</strong> terverifikasi utuh terhadap arsip baseline audit tanpa perubahan data mundur (backdate), serta pelaporan multi-gudang menjadi jauh lebih cepat.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kanan: 3 Angka Animasi + Grafik Penurunan Selisih -->
+          <div class="about-right reveal-item" style="--stagger: 90ms">
+            <div class="big-metrics-row">
+              <div class="big-metric">
+                <span class="big-num" data-count-to="3326" data-count-format="id">3.326</span>
+                <span class="big-label">Jenis Barang</span>
+              </div>
+              <div class="big-metric">
+                <span class="big-num"><span data-count-to="17">17</span>+<span data-count-to="6">6</span></span>
+                <span class="big-label">Menu &amp; FORM APP</span>
+              </div>
+              <div class="big-metric">
+                <span class="big-num text-cobalt" data-count-to="8">8</span>
+                <span class="big-label">Gudang Aktif</span>
+              </div>
+            </div>
+
+            <div class="bezel-outer">
+              <div class="bezel-inner chart-card">
+                <div class="chart-top">
+                  <div>
+                    <span class="mini-badge badge-green">Data Nyata Lapangan</span>
+                    <h3 class="chart-title">Penurunan Selisih Stok Opname</h3>
+                  </div>
+                  <div class="chart-switch" role="tablist" aria-label="Pilih gudang">
+                    <button type="button" class="chart-btn is-active" data-chart-wh="wh07" aria-selected="true">WH
+                      07</button>
+                    <button type="button" class="chart-btn" data-chart-wh="wh05" aria-selected="false">WH 05</button>
+                  </div>
+                </div>
+                <div class="chart-stage" id="opname-chart-stage" aria-live="polite"></div>
+                <p class="chart-foot" id="opname-chart-summary">
+                  <strong>Gudang WH 07:</strong> Selisih turun dari <strong>29,57%</strong> (Agustus) menjadi
+                  <strong>1,22%</strong> (November).
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 3. PAMERAN VISUAL UTAMA: GAMBAR BESAR + 1-2 KALIMAT PENJELASAN -->
+      <section class="section-open" id="karya">
+        <div class="container">
+          <div class="gallery-header-row reveal-item">
+            <div class="section-head section-head-tight">
+              <p class="section-kicker"><span class="brand-slash">/</span> KARYA</p>
+              <h2 class="section-title">Tampilan</h2>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter gambar tampilan">
+              <button type="button" class="filter-pill is-active" data-gallery-filter="all" aria-selected="true">Semua (10)</button>
+              <button type="button" class="filter-pill" data-gallery-filter="ops" aria-selected="false">Operasional
+                (3)</button>
+              <button type="button" class="filter-pill" data-gallery-filter="stok" aria-selected="false">Stok &amp;
+                Riwayat (3)</button>
+              <button type="button" class="filter-pill" data-gallery-filter="kontrol" aria-selected="false">Kontrol Selisih (1)</button>
+              <button type="button" class="filter-pill" data-gallery-filter="form" aria-selected="false">FORM APP (3)</button>
+            </div>
+          </div>
+
+          <!-- Slider Interaktif Utama (Bisa Geser Kiri-Kanan, Drag/Swipe, Auto-Slide & Thumbnail) -->
+          <div class="showcase-slider reveal-item" id="showcase-slider">
+            <div class="bezel-outer">
+              <div class="bezel-inner slider-shell">
+
+                <!-- Header Slider (Label Kategori di Luar Gambar agar Tidak Menutupi Screenshot) -->
+                <div class="slider-chrome">
+                  <div class="slider-meta-left">
+                    <span class="slider-cat-badge" id="slider-cat-badge">Operasional</span>
+                    <span class="slider-counter" id="slider-counter">01 / 10</span>
+                  </div>
+                  <div class="slider-controls-right">
+                    <button type="button" class="slider-chip-btn" id="slider-autoplay-btn" aria-pressed="true"
+                      title="Jeda atau lanjutkan geser otomatis">
+                      <span class="autoplay-dot" aria-hidden="true"></span>
+                      <span id="slider-autoplay-label">Auto-Slide</span>
+                    </button>
+                    <button type="button" class="slider-chip-btn" id="slider-zoom-btn"
+                      title="Perbesar gambar layar penuh">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="15 3 21 3 21 9" />
+                        <polyline points="9 21 3 21 3 15" />
+                        <line x1="21" y1="3" x2="14" y2="10" />
+                        <line x1="3" y1="21" x2="10" y2="14" />
+                      </svg>
+                      <span>Perbesar</span>
+                    </button>
+                    <div class="slider-nav-pair">
+                      <button type="button" class="slider-arrow-btn" id="slider-prev" aria-label="Tampilan sebelumnya">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                          stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="15 18 9 12 15 6" />
+                        </svg>
+                      </button>
+                      <button type="button" class="slider-arrow-btn" id="slider-next" aria-label="Tampilan berikutnya">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                          stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="9 18 15 12 9 6" />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Panggung Geser Gambar (Drag Mouse / Swipe HP / Tombol Panah) -->
+                <div class="slider-viewport" id="slider-viewport" tabindex="0" aria-roledescription="carousel"
+                  aria-label="Galeri tampilan aplikasi">
+                  <div class="slider-track" id="slider-track">
+                    <!-- 7 slide asli dirender bersih oleh script.js + fallback pertama untuk non-JS -->
+                    <div class="slider-slide" data-slide-cat="ops">
+                      <img src="assets/admin-dashboard.png" alt="Tangkapan layar asli Dashboard Status Kendaraan"
+                        class="slider-img" draggable="false">
+                    </div>
+                  </div>
+
+                  <button type="button" class="stage-arrow stage-arrow-prev" id="stage-prev"
+                    aria-label="Geser ke tampilan sebelumnya">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="15 18 9 12 15 6" />
+                    </svg>
+                  </button>
+                  <button type="button" class="stage-arrow stage-arrow-next" id="stage-next"
+                    aria-label="Geser ke tampilan berikutnya">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="9 18 15 12 9 6" />
+                    </svg>
+                  </button>
+                </div>
+
+                <!-- Garis Progres Auto-Slide -->
+                <div class="slider-progress-track" aria-hidden="true">
+                  <div class="slider-progress-bar" id="slider-progress-bar"></div>
+                </div>
+
+                <!-- Penjelasan Singkat 1-2 Kalimat di Bawah Gambar -->
+                <div class="slider-caption-bar" id="slider-caption-bar">
+                  <div class="slider-caption-text">
+                    <h3 class="slider-title" id="slider-title">Dashboard Pemantauan Mobil</h3>
+                    <p class="slider-desc" id="slider-desc">Langsung kelihatan mobil yang masih di jalan, sudah
+                      diterima, dan total kiriman hari itu plus export Excel.</p>
+                  </div>
+                  <span class="slider-drag-hint">Geser kiri / kanan · Klik gambar untuk perbesar</span>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 4. PENGALAMAN, ALAT KERJA & KONTAK (RINGKAS) -->
+      <section class="section-band" id="pengalaman">
+        <div class="container exp-stack">
+
+          <div class="reveal-item">
+            <div class="section-head">
+              <p class="section-kicker"><span class="brand-slash">/</span> PENGALAMAN &amp; PENDIDIKAN</p>
+              <h2 class="section-title">Pengalaman &amp; Pendidikan</h2>
+            </div>
+
+            <div class="bezel-outer">
+              <div class="bezel-inner timeline-card">
+                <div class="timeline-row">
+                  <div class="timeline-meta">
+                    <span class="timeline-period text-cobalt">APRIL 2025 — SEKARANG</span>
+                    <h3 class="card-title">PT. Sahabat Intim Plasindo</h3>
+                    <span class="timeline-org">AI-Assisted Development · Web Application Development</span>
+                  </div>
+                  <div class="timeline-detail">
+                    <ul class="timeline-bullets">
+                      <li>Merancang dan mengembangkan Web Application untuk menyederhanakan alur kerja administrasi dan
+                        operasional melalui sistem digital.</li>
+                      <li>Mengembangkan Inventory Management System untuk mengelola proses barang masuk (Inbound) dan
+                        barang keluar (Outbound), serta mempermudah pencatatan dan pemantauan stok secara terstruktur.
+                      </li>
+                      <li>Membangun Workflow Automation menggunakan n8n untuk mengotomatisasi proses kerja dan
+                        mengurangi pekerjaan manual.</li>
+                      <li>Memanfaatkan Artificial Intelligence (AI) dan Google Antigravity sebagai alat bantu dalam
+                        proses pengembangan solusi digital.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="timeline-row">
+                  <div class="timeline-meta">
+                    <span class="timeline-period">2023</span>
+                    <h3 class="card-title">Freelancer Admin Sales</h3>
+                    <span class="timeline-org">Avodah Tour &amp; Travel</span>
+                  </div>
+                  <div class="timeline-detail">
+                    <ul class="timeline-bullets">
+                      <li>Melakukan penginputan tiket ke dalam sistem Travelite untuk diterbitkan menjadi invoice.</li>
+                      <li>Menentukan biaya jasa (service fee) berdasarkan harga jual dan NTA.</li>
+                      <li>Menerbitkan invoice dari berbagai portal maskapai, yaitu Citilink, Lion Air, Pelita Air, dan
+                        Garuda Indonesia.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="timeline-row">
+                  <div class="timeline-meta">
+                    <span class="timeline-period text-cobalt">SAAT INI</span>
+                    <h3 class="card-title">S1 Manajemen (Mahasiswa Aktif)</h3>
+                    <span class="timeline-org">Universitas Bina Sarana Informatika (UBSI)</span>
+                  </div>
+                  <div class="timeline-detail">
+                    <p class="body-sm">Sedang menempuh pendidikan Sarjana (S1) jurusan Manajemen sembari aktif berkarya
+                      di bidang administrasi operasional dan pengembangan solusi digital.</p>
+                  </div>
+                </div>
+
+                <div class="timeline-row">
+                  <div class="timeline-meta">
+                    <span class="timeline-period">2020 — 2023</span>
+                    <h3 class="card-title">Jurusan IPS</h3>
+                    <span class="timeline-org">SMA Negeri 57 Jakarta</span>
+                  </div>
+                  <div class="timeline-detail">
+                    <ul class="timeline-bullets">
+                      <li>Aktif mengikuti Ekstrakurikuler Badminton dan dipercaya sebagai Ketua Kelompok Ekstrakurikuler
+                        Badminton (2023).</li>
+                      <li>Bekerja sama dengan 5 anggota tim untuk mengelola pendaftaran peserta ekstrakurikuler.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Keterampilan (2 Kolom Centang Biru) & Peralatan (Pill Putih Berikon Warna Asli) -->
+            <div class="bezel-outer skills-tools-wrap reveal-item">
+              <div class="bezel-inner skills-tools-box">
+                <div class="skills-group">
+                  <h3 class="skills-heading">Keterampilan</h3>
+                  <ul class="skills-checklist">
+                    <li>
+                      <span class="check-circle" aria-hidden="true">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3"
+                          stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                      </span>
+                      <span>Pencatatan keluar-masuk barang &amp; pengelolaan stok multi-gudang</span>
+                    </li>
+                    <li>
+                      <span class="check-circle" aria-hidden="true">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3"
+                          stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                      </span>
+                      <span>Audit, pencocokan fisik opname, &amp; penelusuran selisih stok</span>
+                    </li>
+                    <li>
+                      <span class="check-circle" aria-hidden="true">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3"
+                          stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                      </span>
+                      <span>Membangun aplikasi web operasional dengan pendekatan Vibe Coding (AI)</span>
+                    </li>
+                    <li>
+                      <span class="check-circle" aria-hidden="true">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3"
+                          stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                      </span>
+                      <span>Perancangan alur kerja lapangan (FORM APP multi-divisi &amp; kontrol persetujuan)</span>
+                    </li>
+                    <li>
+                      <span class="check-circle" aria-hidden="true">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3"
+                          stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                      </span>
+                      <span>Pembuatan otomasi alur kerja &amp; pengingat notifikasi antar sistem</span>
+                    </li>
+                    <li>
+                      <span class="check-circle" aria-hidden="true">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3"
+                          stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                      </span>
+                      <span>Koordinasi tim lapangan, analisis kendala cepat, &amp; kerja teliti</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="tools-group">
+                  <h3 class="skills-heading">Peralatan</h3>
+                  <div class="tools-pill-grid">
+                    <!-- Google Antigravity -->
+                    <div class="tool-badge-pill">
+                      <span class="tool-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                          <defs>
+                            <linearGradient id="agGrad" x1="3" y1="20" x2="21" y2="4" gradientUnits="userSpaceOnUse">
+                              <stop offset="0%" stop-color="#4285F4" />
+                              <stop offset="45%" stop-color="#34A853" />
+                              <stop offset="75%" stop-color="#FBBC05" />
+                              <stop offset="100%" stop-color="#EA4335" />
+                            </linearGradient>
+                          </defs>
+                          <path d="M5 19.5C7.6 11.2 10.1 4.5 12 4.5C13.9 4.5 16.4 11.2 19 19.5" stroke="url(#agGrad)"
+                            stroke-width="3.2" stroke-linecap="round" />
+                          <path d="M8.5 15.2C10.5 13.7 13.5 13.7 15.5 15.2" stroke="#4285F4" stroke-width="2.2"
+                            stroke-linecap="round" />
+                        </svg>
+                      </span>
+                      <span>Google Antigravity</span>
+                    </div>
+
+                    <!-- Google Stitch -->
+                    <div class="tool-badge-pill">
+                      <span class="tool-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                          <defs>
+                            <linearGradient id="stitchGrad" x1="4" y1="4" x2="20" y2="20"
+                              gradientUnits="userSpaceOnUse">
+                              <stop offset="0%" stop-color="#4285F4" />
+                              <stop offset="50%" stop-color="#34A853" />
+                              <stop offset="100%" stop-color="#FBBC05" />
+                            </linearGradient>
+                          </defs>
+                          <path d="M12 3.5L14.2 9.8L20.5 12L14.2 14.2L12 20.5L9.8 14.2L3.5 12L9.8 9.8L12 3.5Z"
+                            fill="url(#stitchGrad)" />
+                          <circle cx="18" cy="6" r="1.5" fill="#EA4335" />
+                        </svg>
+                      </span>
+                      <span>Google Stitch</span>
+                    </div>
+
+                    <!-- Supabase -->
+                    <div class="tool-badge-pill">
+                      <span class="tool-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                          <path
+                            d="M13.3 21.2C12.7 22 11.5 21.5 11.5 20.6V13.5H19.5C20.6 13.5 21.2 14.8 20.5 15.6L13.3 21.2Z"
+                            fill="#3ECF8E" />
+                          <path d="M10.7 2.8C11.3 2 12.5 2.5 12.5 3.4V10.5H4.5C3.4 10.5 2.8 9.2 3.5 8.4L10.7 2.8Z"
+                            fill="#249361" />
+                        </svg>
+                      </span>
+                      <span>Supabase</span>
+                    </div>
+
+                    <!-- n8n -->
+                    <div class="tool-badge-pill">
+                      <span class="tool-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                          <path d="M6.5 12H11.5M14.5 12L17.5 8M14.5 12L17.5 16" stroke="#EA4B71" stroke-width="2"
+                            stroke-linecap="round" />
+                          <circle cx="5" cy="12" r="2.4" fill="#EA4B71" />
+                          <circle cx="13" cy="12" r="2.4" fill="#EA4B71" />
+                          <circle cx="19" cy="7.5" r="2.2" fill="#EA4B71" />
+                          <circle cx="19" cy="16.5" r="2.2" fill="#EA4B71" />
+                        </svg>
+                      </span>
+                      <span>n8n</span>
+                    </div>
+
+                    <!-- PostgreSQL -->
+                    <div class="tool-badge-pill">
+                      <span class="tool-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                          <ellipse cx="12" cy="6" rx="7.5" ry="3" fill="#336791" />
+                          <path d="M4.5 6V12C4.5 13.66 7.86 15 12 15C16.14 15 19.5 13.66 19.5 12V6" stroke="#336791"
+                            stroke-width="2" fill="rgba(51,103,145,0.16)" />
+                          <path d="M4.5 12V18C4.5 19.66 7.86 21 12 21C16.14 21 19.5 19.66 19.5 18V12" stroke="#336791"
+                            stroke-width="2" fill="rgba(51,103,145,0.08)" />
+                        </svg>
+                      </span>
+                      <span>PostgreSQL</span>
+                    </div>
+
+                    <!-- Vercel -->
+                    <div class="tool-badge-pill">
+                      <span class="tool-icon" aria-hidden="true">
+                        <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                          <path d="M12 4L21 19.5H3L12 4Z" fill="#111827" />
+                        </svg>
+                      </span>
+                      <span>Vercel</span>
+                    </div>
+
+                    <!-- Microsoft Excel -->
+                    <div class="tool-badge-pill">
+                      <span class="tool-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                          <rect x="6" y="3" width="14" height="18" rx="2.2" fill="#21A366" />
+                          <rect x="13" y="3" width="7" height="9" rx="1.5" fill="#33C481" />
+                          <rect x="3" y="6.5" width="10.5" height="11" rx="2" fill="#107C41" />
+                          <path d="M6.2 9.5L10.3 14.5M10.3 9.5L6.2 14.5" stroke="#FFFFFF" stroke-width="1.9"
+                            stroke-linecap="round" />
+                        </svg>
+                      </span>
+                      <span>Microsoft Excel</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>/MDH M. Doni Habib'Bari · Admin Produksi &amp; Vibe Coder</span>
+        <span>Jakarta Barat, DKI Jakarta (11520)</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Lightbox Perbesar Gambar (Tema Terang + Animasi Halus) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div class="lightbox-heading">
+          <h3 id="lightbox-title" class="lightbox-title">Pratinjau Tampilan</h3>
+          <span id="lightbox-counter" class="lightbox-counter">01 / 07</span>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" class="icon-btn" id="lightbox-prev" aria-label="Gambar sebelumnya">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="lightbox-next" aria-label="Gambar berikutnya">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="lightbox-close" data-lightbox-close aria-label="Tutup pratinjau">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="lightbox-stage">
+        <img src="" alt="" id="lightbox-img" class="lightbox-img">
+      </div>
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js?v=2"></script>
+</body>
+
+</html>
