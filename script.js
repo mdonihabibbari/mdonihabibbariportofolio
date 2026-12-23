@@ -589,24 +589,65 @@
     if (lightbox.hasAttribute("hidden")) return;
     lightbox.setAttribute("hidden", "");
     document.body.style.overflow = "";
+    if (btnPrevLightbox) btnPrevLightbox.style.display = "";
+    if (btnNextLightbox) btnNextLightbox.style.display = "";
+    lightboxMode = "gallery";
     startAutoplayTimer();
     if (lastTrigger && typeof lastTrigger.focus === "function") {
       lastTrigger.focus();
     }
   }
 
+  let lightboxMode = "gallery";
+
+  function openSingleLightbox(src, title, caption, triggerEl) {
+    lastTrigger = triggerEl || document.activeElement;
+    lightboxMode = "single";
+    stopAutoplayTimer();
+    if (lightboxStage) {
+      lightboxStage.innerHTML = '<img src="' + src + '" alt="' + title + '" id="lightbox-img" class="lightbox-img">';
+    } else if (lightboxImg) {
+      lightboxImg.src = src;
+      lightboxImg.alt = title;
+    }
+    lightboxTitle.textContent = title;
+    lightboxCaption.textContent = caption;
+    lightboxCounter.textContent = "Sertifikat";
+    if (btnPrevLightbox) btnPrevLightbox.style.display = "none";
+    if (btnNextLightbox) btnNextLightbox.style.display = "none";
+    lightbox.removeAttribute("hidden");
+    document.body.style.overflow = "hidden";
+    const closeBtn = document.getElementById("lightbox-close");
+    if (closeBtn) closeBtn.focus();
+  }
+
+  document.querySelectorAll("[data-cert-preview]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      openSingleLightbox(
+        el.getAttribute("data-cert-src"),
+        el.getAttribute("data-cert-title"),
+        el.getAttribute("data-cert-caption"),
+        el
+      );
+    });
+  });
+
   document.querySelectorAll("[data-lightbox-close]").forEach(function (el) {
     el.addEventListener("click", closeLightbox);
   });
 
-  if (btnPrevLightbox) btnPrevLightbox.addEventListener("click", function () { renderLightbox(lightboxIndex - 1); });
-  if (btnNextLightbox) btnNextLightbox.addEventListener("click", function () { renderLightbox(lightboxIndex + 1); });
+  if (btnPrevLightbox) btnPrevLightbox.addEventListener("click", function () {
+    if (lightboxMode === "gallery") renderLightbox(lightboxIndex - 1);
+  });
+  if (btnNextLightbox) btnNextLightbox.addEventListener("click", function () {
+    if (lightboxMode === "gallery") renderLightbox(lightboxIndex + 1);
+  });
 
   document.addEventListener("keydown", function (event) {
     if (lightbox.hasAttribute("hidden")) return;
     if (event.key === "Escape") closeLightbox();
-    else if (event.key === "ArrowLeft") renderLightbox(lightboxIndex - 1);
-    else if (event.key === "ArrowRight") renderLightbox(lightboxIndex + 1);
+    else if (lightboxMode === "gallery" && event.key === "ArrowLeft") renderLightbox(lightboxIndex - 1);
+    else if (lightboxMode === "gallery" && event.key === "ArrowRight") renderLightbox(lightboxIndex + 1);
   });
 
   // 9. Menu Mobile
